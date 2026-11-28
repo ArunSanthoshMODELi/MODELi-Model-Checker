@@ -30,4 +30,4 @@ The zip also holds: an all-users installer for company PCs, the user guide, the 
 - VirusTotal: https://www.virustotal.com/gui/file/70005bd433d51818d325b25d6fe0759163ed38b295c541eab8c0dfd694ed7d2e (0 of 64 vendors flagged it)
 
 ### Feedback
-PASTE-FEEDBACK-FORM-LINK-HERE, or open an Issue on this page.
+Open an Issue on this page: click **Issues**, then **New issue**.

@@ -48,9 +48,7 @@ To remove it: Windows Settings, Apps, **MODELi Revit Checker (Beta)**, Uninstall
 
 I would like to hear what works and what doesn't.
 
-- **Quick feedback form:** PASTE-FEEDBACK-FORM-LINK-HERE
-- **Bugs and ideas:** open an [Issue](../../issues) on this page
-- **Email:** PASTE-EMAIL-HERE
+- **Bugs, questions and ideas:** open an [Issue](../../issues) on this page. Click **New issue** and tell me what happened.
 
 When you report a problem, please include your Revit version, the add-in version (click the MODELi logo on the ribbon), and a screenshot. **Check the screenshot first** and blur project names, client names and your user name.
 

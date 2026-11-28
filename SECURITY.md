@@ -1,6 +1,6 @@
 # Security
 
-If you find a security problem in MODELi Revit Checker, please report it privately by email to PASTE-EMAIL-HERE. Please don't post it as a public Issue. I will reply as soon as I can and fix confirmed problems in the next release.
+If you find a security problem in MODELi Revit Checker, please report it privately: open the **Security** tab of this repository and click **Report a vulnerability**. Please don't post it as a public Issue. I will reply as soon as I can and fix confirmed problems in the next release.
 
 **What the add-in does and doesn't do**
 - It makes no network connections and sends no data anywhere.
